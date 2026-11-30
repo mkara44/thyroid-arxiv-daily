@@ -63,6 +63,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**GALA-3D: Self-Supervised Global and Local Anatomical Pretraining for Label-Efficient 3D Medical Image Segmentation**|Aloys Portafaix et.al.|[2611.37515](http://arxiv.org/abs/2611.37515)|null|
+|**2026-11-27**|**Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging**|Luu Le et.al.|[2611.37458](http://arxiv.org/abs/2611.37458)|null|
+|**2026-11-27**|**TAC: Target-Anchored Coverage for Source-Target Curation in Cross-Center Medical Image Segmentation**|Xiwen Chen et.al.|[2611.36880](http://arxiv.org/abs/2611.36880)|null|
+|**2026-11-26**|**Task-Conditioned 3D U-Nets via Hypernetworks for Data-Scarce Medical Segmentation**|Luca Hagen et.al.|[2611.35983](http://arxiv.org/abs/2611.35983)|null|
 |**2026-11-24**|**Can AI Design a Better nnU-Net? A Hypothesis-Driven Architecture Discovery Loop from Failures to Design Rules**|Songtao Jiang et.al.|[2611.32384](http://arxiv.org/abs/2611.32384)|null|
 |**2026-11-23**|**Medical Image Segmentation Is Now Just Another Coding Task**|Shuheng Cao et.al.|[2611.31673](http://arxiv.org/abs/2611.31673)|null|
 |**2026-11-23**|**Foundation Model and Radiomics Distance Scores for Post-Hoc Segmentation Failure Detection**|Simon Johannes Joham et.al.|[2611.30582](http://arxiv.org/abs/2611.30582)|null|
