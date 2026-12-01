@@ -63,11 +63,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Adaptive Tversky Loss for Improved and Generalizable Medical Image Segmentation**|Yuto Yokoi et.al.|[2611.40871](http://arxiv.org/abs/2611.40871)|null|
+|**2026-11-29**|**Closing the Pareto-Response Loop: Preference-Aware Optimistic Selection for Multi-Objective Bilevel Learning**|Jiaxin Gao et.al.|[2611.39769](http://arxiv.org/abs/2611.39769)|null|
+|**2026-11-29**|**Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation**|Zhanshi Zhu et.al.|[2611.39690](http://arxiv.org/abs/2611.39690)|null|
 |**2026-11-27**|**GALA-3D: Self-Supervised Global and Local Anatomical Pretraining for Label-Efficient 3D Medical Image Segmentation**|Aloys Portafaix et.al.|[2611.37515](http://arxiv.org/abs/2611.37515)|null|
 |**2026-11-27**|**Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging**|Luu Le et.al.|[2611.37458](http://arxiv.org/abs/2611.37458)|null|
 |**2026-11-27**|**TAC: Target-Anchored Coverage for Source-Target Curation in Cross-Center Medical Image Segmentation**|Xiwen Chen et.al.|[2611.36880](http://arxiv.org/abs/2611.36880)|null|
 |**2026-11-26**|**Task-Conditioned 3D U-Nets via Hypernetworks for Data-Scarce Medical Segmentation**|Luca Hagen et.al.|[2611.35983](http://arxiv.org/abs/2611.35983)|null|
 |**2026-11-24**|**Can AI Design a Better nnU-Net? A Hypothesis-Driven Architecture Discovery Loop from Failures to Design Rules**|Songtao Jiang et.al.|[2611.32384](http://arxiv.org/abs/2611.32384)|null|
+|**2026-11-23**|**SERA: Towards Reliable Medical Image Segmentation through Agentic Error Review**|Delin An et.al.|[2611.38016](http://arxiv.org/abs/2611.38016)|null|
 |**2026-11-23**|**Medical Image Segmentation Is Now Just Another Coding Task**|Shuheng Cao et.al.|[2611.31673](http://arxiv.org/abs/2611.31673)|null|
 |**2026-11-23**|**Foundation Model and Radiomics Distance Scores for Post-Hoc Segmentation Failure Detection**|Simon Johannes Joham et.al.|[2611.30582](http://arxiv.org/abs/2611.30582)|null|
 |**2026-11-23**|**WaDiS: Boundary-Preserving Diffusion Segmentation via Multi-Scale Wavelet Conditioning and Frequency-Aware Gating**|Qiang Gao et.al.|[2611.30164](http://arxiv.org/abs/2611.30164)|null|
