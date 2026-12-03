@@ -8,14 +8,14 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 #  Thyroid & Ultrasound AI ArXiv Daily
-### Automatically Updated on 2026.12.02
+### Automatically Updated on 2026.12.03
  
 
 ## Thyroid Analysis
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-15**|**Distinguishing thyroid nodule malignancy using digital palpation**|Brendan M. Unikewicz et.al.|[2611.12563](http://arxiv.org/abs/2611.12563)|null|
+|**2026-11-30**|**Distinguishing thyroid nodule malignancy using digital palpation**|Brendan M. Unikewicz et.al.|[2611.12563](http://arxiv.org/abs/2611.12563)|null|
 |**2026-11-09**|**Leveraging High-Activity Post-Therapeutic I-131 Scans for Deep Learning Reconstruction of Extremely Sparse Planar Images in Differentiated Thyroid Cancer**|Boyang Pan et.al.|[2611.12044](http://arxiv.org/abs/2611.12044)|null|
 |**2026-10-29**|**Radiology Guideline-derived Decision Graph for Efficient Clinical Decision Support**|Xuewen Zhou et.al.|[2610.40327](http://arxiv.org/abs/2610.40327)|null|
 |**2026-10-25**|**Semantic-Aware Deformable Feature Alignment for Thyroid Nodule Segmentation in Ultrasound**|Lei Zhang et.al.|[2610.34244](http://arxiv.org/abs/2610.34244)|null|
@@ -57,6 +57,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**MASTER: Medical Annotation Skills Transferred from Expert Recordings**|Xinliu Zhong et.al.|[2612.02289](http://arxiv.org/abs/2612.02289)|null|
+|**2026-12-01**|**Causality-Adjusted Data Augmentation for Domain Continual Medical Image Segmentation**|Zhanshi Zhu et.al.|[2612.01293](http://arxiv.org/abs/2612.01293)|null|
+|**2026-12-01**|**DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation**|Soumitri Chattopadhyay et.al.|[2612.01070](http://arxiv.org/abs/2612.01070)|null|
+|**2026-12-01**|**UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation**|Soumitri Chattopadhyay et.al.|[2612.01001](http://arxiv.org/abs/2612.01001)|null|
 |**2026-11-30**|**Adaptive Tversky Loss for Improved and Generalizable Medical Image Segmentation**|Yuto Yokoi et.al.|[2611.40871](http://arxiv.org/abs/2611.40871)|null|
 |**2026-11-29**|**Closing the Pareto-Response Loop: Preference-Aware Optimistic Selection for Multi-Objective Bilevel Learning**|Jiaxin Gao et.al.|[2611.39769](http://arxiv.org/abs/2611.39769)|null|
 |**2026-11-29**|**Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation**|Zhanshi Zhu et.al.|[2611.39690](http://arxiv.org/abs/2611.39690)|null|
