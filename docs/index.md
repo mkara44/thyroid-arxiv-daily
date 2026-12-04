@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 #  Thyroid & Ultrasound AI ArXiv Daily
-### Automatically Updated on 2026.12.03
+### Automatically Updated on 2026.12.04
  
 
 ## Thyroid Analysis
