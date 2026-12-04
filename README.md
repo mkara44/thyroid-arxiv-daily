@@ -19,6 +19,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**ICE: One Input Corrector for Many Frozen Models Across Unseen Domains**|Xintao Pang et.al.|[2612.05649](http://arxiv.org/abs/2612.05649)|null|
 |**2026-11-30**|**Distinguishing thyroid nodule malignancy using digital palpation**|Brendan M. Unikewicz et.al.|[2611.12563](http://arxiv.org/abs/2611.12563)|null|
 |**2026-11-09**|**Leveraging High-Activity Post-Therapeutic I-131 Scans for Deep Learning Reconstruction of Extremely Sparse Planar Images in Differentiated Thyroid Cancer**|Boyang Pan et.al.|[2611.12044](http://arxiv.org/abs/2611.12044)|null|
 |**2026-10-29**|**Radiology Guideline-derived Decision Graph for Efficient Clinical Decision Support**|Xuewen Zhou et.al.|[2610.40327](http://arxiv.org/abs/2610.40327)|null|
@@ -63,6 +64,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation**|Chuang Jia et.al.|[2612.05237](http://arxiv.org/abs/2612.05237)|null|
+|**2026-12-02**|**Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation**|Lorenzo Borghi et.al.|[2612.04626](http://arxiv.org/abs/2612.04626)|null|
 |**2026-12-01**|**MASTER: Medical Annotation Skills Transferred from Expert Recordings**|Xinliu Zhong et.al.|[2612.02289](http://arxiv.org/abs/2612.02289)|null|
 |**2026-12-01**|**Causality-Adjusted Data Augmentation for Domain Continual Medical Image Segmentation**|Zhanshi Zhu et.al.|[2612.01293](http://arxiv.org/abs/2612.01293)|null|
 |**2026-12-01**|**DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation**|Soumitri Chattopadhyay et.al.|[2612.01070](http://arxiv.org/abs/2612.01070)|null|
