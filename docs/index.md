@@ -58,6 +58,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**SCI: Style Confounder Intervention for Cross-Domain Few-Shot Medical Image Segmentation**|Chao Fan et.al.|[2612.07234](http://arxiv.org/abs/2612.07234)|null|
 |**2026-12-03**|**GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation**|Chuang Jia et.al.|[2612.05237](http://arxiv.org/abs/2612.05237)|null|
 |**2026-12-02**|**Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation**|Lorenzo Borghi et.al.|[2612.04626](http://arxiv.org/abs/2612.04626)|null|
 |**2026-12-01**|**MASTER: Medical Annotation Skills Transferred from Expert Recordings**|Xinliu Zhong et.al.|[2612.02289](http://arxiv.org/abs/2612.02289)|null|
