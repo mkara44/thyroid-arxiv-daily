@@ -58,6 +58,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation**|Zijie Shen et.al.|[2612.10922](http://arxiv.org/abs/2612.10922)|null|
+|**2026-12-07**|**SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation**|Zijie Shen et.al.|[2612.10572](http://arxiv.org/abs/2612.10572)|null|
+|**2026-12-06**|**Pseudo-depth-assisted medical image segmentation via branch-specific and shared expert adaptation**|Xuanyu Hu et.al.|[2612.09427](http://arxiv.org/abs/2612.09427)|null|
+|**2026-12-05**|**Foundation Model Challenge for Ultrasound Image Analysis**|Jieyun Bai et.al.|[2612.08724](http://arxiv.org/abs/2612.08724)|null|
+|**2026-12-04**|**When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation**|Jianfeng Zhao et.al.|[2612.08185](http://arxiv.org/abs/2612.08185)|null|
 |**2026-12-04**|**SCI: Style Confounder Intervention for Cross-Domain Few-Shot Medical Image Segmentation**|Chao Fan et.al.|[2612.07234](http://arxiv.org/abs/2612.07234)|null|
 |**2026-12-03**|**GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation**|Chuang Jia et.al.|[2612.05237](http://arxiv.org/abs/2612.05237)|null|
 |**2026-12-02**|**Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation**|Lorenzo Borghi et.al.|[2612.04626](http://arxiv.org/abs/2612.04626)|null|
