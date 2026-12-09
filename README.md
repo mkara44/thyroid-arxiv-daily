@@ -64,6 +64,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation**|Huamin Wang et.al.|[2612.13244](http://arxiv.org/abs/2612.13244)|null|
+|**2026-12-08**|**MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation**|Huamin Wang et.al.|[2612.13165](http://arxiv.org/abs/2612.13165)|null|
 |**2026-12-07**|**PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation**|Zijie Shen et.al.|[2612.10922](http://arxiv.org/abs/2612.10922)|null|
 |**2026-12-07**|**SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation**|Zijie Shen et.al.|[2612.10572](http://arxiv.org/abs/2612.10572)|null|
 |**2026-12-06**|**Pseudo-depth-assisted medical image segmentation via branch-specific and shared expert adaptation**|Xuanyu Hu et.al.|[2612.09427](http://arxiv.org/abs/2612.09427)|null|
