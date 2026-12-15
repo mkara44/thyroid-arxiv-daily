@@ -64,12 +64,17 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation**|Qianying Liu et.al.|[2612.22630](http://arxiv.org/abs/2612.22630)|null|
+|**2026-12-14**|**Med-SeNaTra: Content-Adaptive Grouping for Generalizable Medical Image Segmentation**|Luca Drole et.al.|[2612.22310](http://arxiv.org/abs/2612.22310)|null|
+|**2026-12-13**|**MemoryPSI: Rethinking Capacity in Lightweight 3D Medical Image Segmentation**|Xinyu Tong et.al.|[2612.14732](http://arxiv.org/abs/2612.14732)|null|
+|**2026-12-12**|**Curriculum label distribution learning for imbalanced medical image segmentation**|Xiangyu Li et.al.|[2612.20241](http://arxiv.org/abs/2612.20241)|null|
+|**2026-12-11**|**SEMix3D: Statistical-Energy Multiscale Mixing for Efficient 3D Medical Image Segmentation**|Nand Kumar Yadav et.al.|[2612.19456](http://arxiv.org/abs/2612.19456)|null|
 |**2026-12-11**|**Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets**|Hallee E. Wong et.al.|[2612.18696](http://arxiv.org/abs/2612.18696)|null|
 |**2026-12-11**|**Risk-Budgeted Action Posterior Matching for Semi-Supervised 3D Medical Image Segmentation**|Dechen Hao et.al.|[2612.18657](http://arxiv.org/abs/2612.18657)|null|
 |**2026-12-11**|**Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings**|Xingyue Fu et.al.|[2612.17833](http://arxiv.org/abs/2612.17833)|null|
+|**2026-12-10**|**REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation**|Tahir Miri et.al.|[2612.19192](http://arxiv.org/abs/2612.19192)|null|
 |**2026-12-10**|**GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion**|Anghong Du et.al.|[2612.14050](http://arxiv.org/abs/2612.14050)|null|
 |**2026-12-10**|**FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation**|Kushal Vyas et.al.|[2612.14041](http://arxiv.org/abs/2612.14041)|null|
-|**2026-12-09**|**Rethinking Capacity in Lightweight 3D Medical Image Segmentation**|Xinyu Tong et.al.|[2612.14732](http://arxiv.org/abs/2612.14732)|null|
 |**2026-12-09**|**MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation**|Huamin Wang et.al.|[2612.13165](http://arxiv.org/abs/2612.13165)|null|
 |**2026-12-08**|**3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation**|Huamin Wang et.al.|[2612.13244](http://arxiv.org/abs/2612.13244)|null|
 |**2026-12-07**|**PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation**|Zijie Shen et.al.|[2612.10922](http://arxiv.org/abs/2612.10922)|null|
