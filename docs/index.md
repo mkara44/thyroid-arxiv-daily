@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 #  Thyroid & Ultrasound AI ArXiv Daily
-### Automatically Updated on 2026.12.14
+### Automatically Updated on 2026.12.15
  
 
 ## Thyroid Analysis
@@ -58,6 +58,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets**|Hallee E. Wong et.al.|[2612.18696](http://arxiv.org/abs/2612.18696)|null|
+|**2026-12-11**|**Risk-Budgeted Action Posterior Matching for Semi-Supervised 3D Medical Image Segmentation**|Dechen Hao et.al.|[2612.18657](http://arxiv.org/abs/2612.18657)|null|
+|**2026-12-11**|**Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings**|Xingyue Fu et.al.|[2612.17833](http://arxiv.org/abs/2612.17833)|null|
 |**2026-12-10**|**GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion**|Anghong Du et.al.|[2612.14050](http://arxiv.org/abs/2612.14050)|null|
 |**2026-12-10**|**FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation**|Kushal Vyas et.al.|[2612.14041](http://arxiv.org/abs/2612.14041)|null|
 |**2026-12-09**|**Rethinking Capacity in Lightweight 3D Medical Image Segmentation**|Xinyu Tong et.al.|[2612.14732](http://arxiv.org/abs/2612.14732)|null|
