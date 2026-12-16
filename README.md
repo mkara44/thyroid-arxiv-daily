@@ -64,6 +64,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**KAAN: Kolmogorov-Arnold attention network for medical image segmentation**|Dalia Alzu'bi et.al.|[2612.25130](http://arxiv.org/abs/2612.25130)|null|
+|**2026-12-15**|**Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation**|Jian Shi et.al.|[2612.24295](http://arxiv.org/abs/2612.24295)|null|
+|**2026-12-14**|**MinuNet: Efficiency-driven design for volumetric medical image segmentation**|Mehdi Rejali et.al.|[2612.23222](http://arxiv.org/abs/2612.23222)|null|
 |**2026-12-14**|**CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation**|Qianying Liu et.al.|[2612.22630](http://arxiv.org/abs/2612.22630)|null|
 |**2026-12-14**|**Med-SeNaTra: Content-Adaptive Grouping for Generalizable Medical Image Segmentation**|Luca Drole et.al.|[2612.22310](http://arxiv.org/abs/2612.22310)|null|
 |**2026-12-13**|**MemoryPSI: Rethinking Capacity in Lightweight 3D Medical Image Segmentation**|Xinyu Tong et.al.|[2612.14732](http://arxiv.org/abs/2612.14732)|null|
