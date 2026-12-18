@@ -58,6 +58,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation**|Nishi Kanta Paul et.al.|[2612.29278](http://arxiv.org/abs/2612.29278)|null|
+|**2026-12-17**|**Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation**|Peibo Song et.al.|[2612.28922](http://arxiv.org/abs/2612.28922)|null|
+|**2026-12-17**|**From Sparse and Missing Labels to Expert-Validated 3D Tumor Masks: An Iterative Semi-Automated Framework for CT**|Venkata Narayana Bommanaboina et.al.|[2612.28685](http://arxiv.org/abs/2612.28685)|null|
 |**2026-12-16**|**Med-SeNaTra: Content-Adaptive Grouping for Generalizable Medical Image Segmentation**|Luca Drole et.al.|[2612.22310](http://arxiv.org/abs/2612.22310)|null|
 |**2026-12-15**|**KAAN: Kolmogorov-Arnold attention network for medical image segmentation**|Dalia Alzu'bi et.al.|[2612.25130](http://arxiv.org/abs/2612.25130)|null|
 |**2026-12-15**|**Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation**|Jian Shi et.al.|[2612.24295](http://arxiv.org/abs/2612.24295)|null|
