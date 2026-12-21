@@ -58,7 +58,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-17**|**Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation**|Nishi Kanta Paul et.al.|[2612.29278](http://arxiv.org/abs/2612.29278)|null|
+|**2026-12-18**|**SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination**|Anjie Le et.al.|[2612.30897](http://arxiv.org/abs/2612.30897)|null|
+|**2026-12-18**|**Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation**|Paul Hoareau et.al.|[2612.30473](http://arxiv.org/abs/2612.30473)|null|
+|**2026-12-18**|**Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation**|Md Shihabul Islam Shovo et.al.|[2612.29278](http://arxiv.org/abs/2612.29278)|null|
 |**2026-12-17**|**Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation**|Peibo Song et.al.|[2612.28922](http://arxiv.org/abs/2612.28922)|null|
 |**2026-12-17**|**From Sparse and Missing Labels to Expert-Validated 3D Tumor Masks: An Iterative Semi-Automated Framework for CT**|Venkata Narayana Bommanaboina et.al.|[2612.28685](http://arxiv.org/abs/2612.28685)|null|
 |**2026-12-16**|**Med-SeNaTra: Content-Adaptive Grouping for Generalizable Medical Image Segmentation**|Luca Drole et.al.|[2612.22310](http://arxiv.org/abs/2612.22310)|null|
