@@ -15,6 +15,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**BiSF-Net: A bidirectional skip fusion network with multi-kernel attention decoding for IoMT-integrated thyroid nodule segmentation**|Mehreen Kanwal et.al.|[2612.33770](http://arxiv.org/abs/2612.33770)|null|
 |**2026-12-03**|**ICE: One Input Corrector for Many Frozen Models Across Unseen Domains**|Xintao Pang et.al.|[2612.05649](http://arxiv.org/abs/2612.05649)|null|
 |**2026-11-30**|**Distinguishing thyroid nodule malignancy using digital palpation**|Brendan M. Unikewicz et.al.|[2611.12563](http://arxiv.org/abs/2611.12563)|null|
 |**2026-11-09**|**Leveraging High-Activity Post-Therapeutic I-131 Scans for Deep Learning Reconstruction of Extremely Sparse Planar Images in Differentiated Thyroid Cancer**|Boyang Pan et.al.|[2611.12044](http://arxiv.org/abs/2611.12044)|null|
@@ -58,6 +59,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**GazeLIFT: Gaze-Guided Few-Shot Adaptation for Medical Image Segmentation**|Mohammed Oussama Benyahia et.al.|[2612.35097](http://arxiv.org/abs/2612.35097)|null|
+|**2026-12-20**|**eTransUNet: Enhancing Encoder-Decoder Segmentation with Progressive Transformers and Adaptive Attention Mechanism**|Azka Rehman et.al.|[2612.32910](http://arxiv.org/abs/2612.32910)|null|
+|**2026-12-19**|**Local Attention Learns From Registration For In-Context Medical Image Segmentation**|Arthur Ndoko et.al.|[2612.32294](http://arxiv.org/abs/2612.32294)|null|
 |**2026-12-18**|**SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination**|Anjie Le et.al.|[2612.30897](http://arxiv.org/abs/2612.30897)|null|
 |**2026-12-18**|**Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation**|Paul Hoareau et.al.|[2612.30473](http://arxiv.org/abs/2612.30473)|null|
 |**2026-12-18**|**Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation**|Md Shihabul Islam Shovo et.al.|[2612.29278](http://arxiv.org/abs/2612.29278)|null|
