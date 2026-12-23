@@ -59,9 +59,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Local Attention Learns From Registration For In-Context Medical Image Segmentation**|Arthur Ndoko et.al.|[2612.32294](http://arxiv.org/abs/2612.32294)|null|
+|**2026-12-21**|**PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation**|Chengyin Li et.al.|[2612.35931](http://arxiv.org/abs/2612.35931)|null|
 |**2026-12-21**|**GazeLIFT: Gaze-Guided Few-Shot Adaptation for Medical Image Segmentation**|Mohammed Oussama Benyahia et.al.|[2612.35097](http://arxiv.org/abs/2612.35097)|null|
 |**2026-12-20**|**eTransUNet: Enhancing Encoder-Decoder Segmentation with Progressive Transformers and Adaptive Attention Mechanism**|Azka Rehman et.al.|[2612.32910](http://arxiv.org/abs/2612.32910)|null|
-|**2026-12-19**|**Local Attention Learns From Registration For In-Context Medical Image Segmentation**|Arthur Ndoko et.al.|[2612.32294](http://arxiv.org/abs/2612.32294)|null|
 |**2026-12-18**|**SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination**|Anjie Le et.al.|[2612.30897](http://arxiv.org/abs/2612.30897)|null|
 |**2026-12-18**|**Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation**|Paul Hoareau et.al.|[2612.30473](http://arxiv.org/abs/2612.30473)|null|
 |**2026-12-18**|**Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation**|Md Shihabul Islam Shovo et.al.|[2612.29278](http://arxiv.org/abs/2612.29278)|null|
