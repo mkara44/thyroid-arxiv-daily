@@ -59,6 +59,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects**|Ashley Koluda et.al.|[2612.39731](http://arxiv.org/abs/2612.39731)|null|
+|**2026-12-23**|**SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation**|Sicheng Yang et.al.|[2612.39464](http://arxiv.org/abs/2612.39464)|null|
 |**2026-12-22**|**Local Attention Learns From Registration For In-Context Medical Image Segmentation**|Arthur Ndoko et.al.|[2612.32294](http://arxiv.org/abs/2612.32294)|null|
 |**2026-12-21**|**PriorAdapt: A Design Space for Reliability-Aware Prior Conditioning in Medical Image Segmentation**|Chengyin Li et.al.|[2612.35931](http://arxiv.org/abs/2612.35931)|null|
 |**2026-12-21**|**GazeLIFT: Gaze-Guided Few-Shot Adaptation for Medical Image Segmentation**|Mohammed Oussama Benyahia et.al.|[2612.35097](http://arxiv.org/abs/2612.35097)|null|
