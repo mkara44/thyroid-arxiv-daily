@@ -59,6 +59,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation**|Kyungkeon Chung et.al.|[2612.40407](http://arxiv.org/abs/2612.40407)|null|
 |**2026-12-23**|**Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects**|Ashley Koluda et.al.|[2612.39731](http://arxiv.org/abs/2612.39731)|null|
 |**2026-12-23**|**SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation**|Sicheng Yang et.al.|[2612.39464](http://arxiv.org/abs/2612.39464)|null|
 |**2026-12-22**|**Local Attention Learns From Registration For In-Context Medical Image Segmentation**|Arthur Ndoko et.al.|[2612.32294](http://arxiv.org/abs/2612.32294)|null|
