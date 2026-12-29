@@ -65,6 +65,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation**|Zhiqin Zhu et.al.|[2612.44859](http://arxiv.org/abs/2612.44859)|null|
+|**2026-12-26**|**CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation**|Yunxiang Liu et.al.|[2612.42455](http://arxiv.org/abs/2612.42455)|null|
+|**2026-12-26**|**Natural Image and Video Foundation Models Become Strong and Scalable 3D Medical Segmenters**|Yuwen Chen et.al.|[2612.42442](http://arxiv.org/abs/2612.42442)|null|
 |**2026-12-24**|**WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation**|Kyungkeon Chung et.al.|[2612.40407](http://arxiv.org/abs/2612.40407)|null|
 |**2026-12-23**|**Physics-based Simulation and Patient-specific Modeling for Assessment of Candidacy and Device Selection in Transcatheter Closure of Sinus Venosus Defects**|Ashley Koluda et.al.|[2612.39731](http://arxiv.org/abs/2612.39731)|null|
 |**2026-12-23**|**SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation**|Sicheng Yang et.al.|[2612.39464](http://arxiv.org/abs/2612.39464)|null|
