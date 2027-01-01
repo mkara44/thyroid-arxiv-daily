@@ -65,6 +65,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**The Return of Classical Operators: Medical Image Segmentation in the LLM Era**|Qing Xu et.al.|[2612.50249](http://arxiv.org/abs/2612.50249)|null|
 |**2026-12-28**|**MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation**|Zhiqin Zhu et.al.|[2612.44859](http://arxiv.org/abs/2612.44859)|null|
 |**2026-12-26**|**CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation**|Yunxiang Liu et.al.|[2612.42455](http://arxiv.org/abs/2612.42455)|null|
 |**2026-12-26**|**Natural Image and Video Foundation Models Become Strong and Scalable 3D Medical Segmenters**|Yuwen Chen et.al.|[2612.42442](http://arxiv.org/abs/2612.42442)|null|
